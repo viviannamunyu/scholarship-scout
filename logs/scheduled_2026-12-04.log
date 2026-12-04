@@ -1,0 +1,301 @@
+
+==================================================
+Scholarship Scout started: Fri  4 Dec 18:47:58 CAT 2026
+==================================================
+
+Starting Scholarship Scout pipeline...
+
+[1/4] Collecting opportunities...
+Collected page 1/448: 50 posts
+Collected page 2/448: 100 posts
+Collected page 3/448: 150 posts
+Collected page 4/448: 200 posts
+Collected page 5/448: 250 posts
+Collected page 6/448: 300 posts
+Traceback (most recent call last):
+  File "/home/vivian/scholarship-scout/main.py", line 37, in <module>
+    main()
+    ~~~~^^
+  File "/home/vivian/scholarship-scout/main.py", line 15, in main
+    posts = collect_posts(max_pages=10, per_page=50)
+  File "/home/vivian/scholarship-scout/src/collect.py", line 65, in collect_posts
+    response = session.get(
+        API,
+    ...<5 lines>...
+        timeout=30
+    )
+  File "/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/requests/sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+  File "/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+  File "/home/vivian/miniconda3/lib/python3.14/http/client.py", line 1478, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/home/vivian/miniconda3/lib/python3.14/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/home/vivian/miniconda3/lib/python3.14/http/client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/vivian/miniconda3/lib/python3.14/socket.py", line 729, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/vivian/miniconda3/lib/python3.14/ssl.py", line 1315, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/vivian/miniconda3/lib/python3.14/ssl.py", line 1149, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+KeyboardInterrupt
+Finished: Fri  4 Dec 18:48:22 CAT 2026 | Exit status: 0
+==================================================
+
+==================================================
+Scholarship Scout started: Fri Dec  4 19:31:16 CAT 2026
+==================================================
+
+Starting Scholarship Scout pipeline...
+
+[1/4] Collecting opportunities...
+Collected page 1/448: 50 posts
+Collected page 2/448: 100 posts
+Collected page 3/448: 150 posts
+Collected page 4/448: 200 posts
+Collected page 5/448: 250 posts
+Collected page 6/448: 300 posts
+Collected page 7/448: 350 posts
+Collected page 8/448: 400 posts
+Collected page 9/448: 450 posts
+Collected page 10/448: 500 posts
+Saved raw data to: /home/vivian/scholarship-scout/data/raw/opportunities_for_africans_20261204T173147Z.json
+
+[2/4] Cleaning collected opportunities...
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname UNAOC identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname AFC identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname LVMH identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname ISHR identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname JST identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname AFS identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname WAT identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname II identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname AI identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname IASA identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname NBC identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname IC identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname DTB identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname KPMG identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname CET identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname DOT identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname RFG identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname RISE identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname KRA identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname PPS identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname SADC identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname ET identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname NIVEA identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname FAO identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname SIWES identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname WIPO identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname G identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname CFA identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname CEPS identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname ILO identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname SAIS identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname BMW identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname WAAW identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname IJP identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname AUC identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname IREX identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname HBS identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname MTN identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname WACSI identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname NNPC identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname SI identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname FNB identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname SDRB identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname WI identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname U identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname APDD identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname F identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname HSC identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname FCMB identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname UBC identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname UGHE identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname EBID identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname LIRA identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname IWA identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname UN identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname ITU identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname IMF identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname EAT identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname R identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname TWAS identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname IGF identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname GTB identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname YALI identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname OCJ identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname NTT identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname CEST identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname AFLI identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname UBA identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname MSF identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname TGI identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname ICGEB identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname EAC identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname NDMC identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname E identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname I identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname JBN identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname KAUST identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname CA identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname N identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname MORE identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname UJ identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname EY identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname KCD identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname KAS identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname S identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname IRENA identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname CIG identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+/home/vivian/scholarship-scout/.venv/lib/python3.14/site-packages/dateutil/parser/_parser.py:1201: UnknownTimezoneWarning: tzname MUSON identified but not understood.  Pass `tzinfos` argument in order to correctly return a timezone-aware datetime.  In a future version, this will raise an exception.
+  warnings.warn("tzname {tzname} identified but not understood.  "
+
+[3/4] Filtering opportunities and saving reports...
+
+Parquet saved: /home/vivian/scholarship-scout/outputs/open_relevant_opportunities.parquet
+
+=======================================================
+SCHOLARSHIP SCOUT - FILTERING SUMMARY
+=======================================================
+Total extracted: 500
+Open relevant opportunities: 11
+Opportunities needing review: 178
+
+All records: /home/vivian/scholarship-scout/data/processed/all_extracted_opportunities.csv
+Open opportunities: /home/vivian/scholarship-scout/outputs/open_relevant_opportunities.csv
+Manual review: /home/vivian/scholarship-scout/outputs/opportunities_needing_review.csv
+
+First five open opportunities:
+                                                                                                                                       title                                             field                                  eligibility                                                                                             funding   deadline
+     French Government’s Make Our Planet Great Again (MOPGA) Scholarship Program 2027 for early-career Researchers (Funded Study in France).                             Environmental science International eligibility mentioned (verify)                                                                                          Not stated 2026-12-15
+         The Changemakers for Responsible Tech & AI Programme 2027 for young changemakers (€1,200 Stipend plus Fully Funded Regional Summit)        Artificial intelligence | Computer science        Africa eligible (verify country list)                    Full funding mentioned, Amounts: €1,200, Stipend, Accommodation (verify details) 2027-01-06
+                             The French Government Eiffel Excellence Scholarship Programme 2027 for Masters & Ph.D. Study in France (Funded) Mathematics | Finance and economics | Engineering International eligibility mentioned (verify)                                  Amounts: €1,200, €2,100, Stipend, Tuition support (verify details) 2027-01-06
+Egypt-Japan University of Science and Technology (E-JUST) TICAD9 Postgraduate Scholarship Program 2027 for African graduates. (Fully Funded)                    Computer science | Engineering        Africa eligible (verify country list)                    Full funding mentioned, Stipend, Tuition support, Accommodation (verify details) 2027-01-10
+                         2027/2029 Erasmus Mundus Master’s Scholarship in Journalism, Media and Globalisation (Fully Funded study in Europe)                             Finance and economics International eligibility mentioned (verify) Full funding mentioned, Amounts: €9,000, €12,000, €1,400, Stipend, Tuition support (verify details) 2027-01-10
+
+[4/4] Sending email report...
+SUCCESS: Email sent successfully.
+Recipients: 1
+Attachment: open_relevant_opportunities.csv
+Opportunities: 11
+
+Scholarship Scout pipeline completed.
+Please review the CSV and verify deadlines, eligibility and funding against the original pages.
+Finished: Fri Dec  4 19:31:52 CAT 2026 | Exit status: 0
+==================================================
