@@ -28,17 +28,17 @@ OPEN_CSV = ROOT / "outputs" / "open_relevant_opportunities.csv"
 
 load_dotenv(ROOT / ".env")
 
-NAVY = "#101D35"
-NAVY_LIGHT = "#192B49"
-NAVY_MID = "#233B5E"
-TEAL = "#20B8A8"
+NAVY = "#0B1730"
+NAVY_LIGHT = "#172A46"
+NAVY_MID = "#203A5E"
+TEAL = "#35D0C0"
 TEAL_DARK = "#087F75"
-GOLD = "#E9B65B"
-BG = "#F3F6FA"
-WHITE = "#FFFFFF"
-TEXT = "#192B42"
-MUTED = "#728096"
-BORDER = "#E4EAF1"
+GOLD = "#F0C36D"
+BG = "#0B1730"
+WHITE = "#172A46"
+TEXT = "#F4F7FC"
+MUTED = "#B8C7DA"
+BORDER = "#304765"
 
 st.set_page_config(
     page_title="Scholarship Scout",
@@ -55,10 +55,30 @@ st.set_page_config(
 st.markdown(
     f"""
     <style>
-    /* Main application */
-    .stApp {{
-        background-color: {BG};
+    /* Main application: deep navy with high-contrast text */
+    .stApp, [data-testid="stAppViewContainer"],
+    [data-testid="stMain"], .main {{
+        background-color: {BG} !important;
+        color: {TEXT} !important;
+    }}
+
+    .stMarkdown, .stText, p, li, label, small,
+    [data-testid="stCaptionContainer"] {{
         color: {TEXT};
+    }}
+
+    [data-testid="stMain"] h1,
+    [data-testid="stMain"] h2,
+    [data-testid="stMain"] h3,
+    [data-testid="stMain"] h4,
+    [data-testid="stMain"] h5,
+    [data-testid="stMain"] h6 {{
+        color: #FFFFFF !important;
+    }}
+
+    [data-testid="stMain"] [data-testid="stMarkdownContainer"] p,
+    [data-testid="stMain"] [data-testid="stMarkdownContainer"] li {{
+        color: #E4ECF7;
     }}
 
     [data-testid="stHeader"] {{
@@ -105,7 +125,7 @@ st.markdown(
 
     /* Headings */
     h1, h2, h3 {{
-        color: {NAVY} !important;
+        color: #FFFFFF !important;
         font-weight: 700 !important;
         letter-spacing: -0.5px;
     }}
@@ -133,7 +153,7 @@ st.markdown(
     }}
 
     [data-testid="stMetricValue"] {{
-        color: {NAVY} !important;
+        color: #FFFFFF !important;
         font-size: 1.9rem !important;
         font-weight: 750 !important;
     }}
@@ -178,6 +198,40 @@ st.markdown(
         background: {WHITE};
         border: 1px solid {BORDER};
         border-radius: 11px;
+    }}
+
+    /* Inputs, selectors and form controls */
+    [data-testid="stMain"] input,
+    [data-testid="stMain"] textarea,
+    [data-testid="stMain"] [data-baseweb="select"] > div,
+    [data-testid="stMain"] [data-baseweb="input"] > div {{
+        background-color: #172A46 !important;
+        color: #FFFFFF !important;
+        border-color: #49617F !important;
+    }}
+
+    [data-testid="stMain"] input::placeholder,
+    [data-testid="stMain"] textarea::placeholder {{
+        color: #B8C7DA !important;
+        opacity: 1;
+    }}
+
+    [data-testid="stMain"] [data-baseweb="select"] *,
+    [data-testid="stMain"] [role="combobox"] {{
+        color: #FFFFFF !important;
+    }}
+
+    [data-testid="stMain"] [data-testid="stDataFrame"],
+    [data-testid="stMain"] [data-testid="stTable"] {{
+        background: #172A46 !important;
+        border: 1px solid #304765;
+        border-radius: 12px;
+    }}
+
+    [data-testid="stMain"] [data-testid="stExpander"] summary,
+    [data-testid="stMain"] [data-testid="stExpander"] details {{
+        color: #F4F7FC !important;
+        background: #172A46;
     }}
 
     /* Alerts */
@@ -227,7 +281,7 @@ st.markdown(
     }}
 
     .section-label {{
-        color: {MUTED};
+        color: #C9D7E8;
         font-size: 0.82rem;
         font-weight: 700;
         letter-spacing: 1px;
@@ -246,7 +300,7 @@ st.markdown(
     }}
 
     .opportunity-card h4 {{
-        color: {NAVY};
+        color: #FFFFFF;
         font-size: 1.05rem;
         margin: 0 0 9px 0;
     }}
@@ -299,6 +353,74 @@ st.markdown(
         color: {MUTED};
         font-size: 0.78rem;
         padding: 20px 0 5px 0;
+    }}
+
+    /* Navigation and content refinements */
+    [data-testid="stSidebar"] [data-testid="stRadio"] > label {{
+        color: #AFC0D5;
+        font-size: 0.72rem;
+        font-weight: 800;
+        letter-spacing: 1.2px;
+    }}
+
+    [data-testid="stSidebar"] [role="radiogroup"] {{
+        gap: 5px;
+    }}
+
+    [data-testid="stSidebar"] [role="radiogroup"] label {{
+        border-radius: 9px;
+        padding: 8px 10px;
+        transition: background 0.2s ease;
+    }}
+
+    [data-testid="stSidebar"] [role="radiogroup"] label:hover {{
+        background: rgba(255,255,255,0.08);
+    }}
+
+    .stTabs [data-baseweb="tab-list"] {{
+        gap: 8px;
+    }}
+
+    .stTabs [data-baseweb="tab"] {{
+        border-radius: 8px 8px 0 0;
+    }}
+
+    .info-panel {{
+        background: {WHITE};
+        border: 1px solid {BORDER};
+        border-radius: 14px;
+        padding: 20px 22px;
+        box-shadow: 0 3px 12px rgba(16, 29, 53, 0.04);
+        height: 100%;
+    }}
+
+    .info-panel h3 {{
+        color: #FFFFFF !important;
+        font-size: 1.05rem;
+        margin: 0 0 8px 0;
+    }}
+
+    .info-panel p {{
+        color: {MUTED};
+        font-size: 0.88rem;
+        line-height: 1.55;
+        margin: 4px 0;
+    }}
+
+    .status-pill {{
+        display: inline-block;
+        border-radius: 20px;
+        background: #E7F6F2;
+        color: {TEAL_DARK};
+        padding: 5px 10px;
+        font-size: 0.74rem;
+        font-weight: 700;
+        margin: 5px 0 8px 0;
+    }}
+
+    .muted-note {{
+        color: {MUTED};
+        font-size: 0.82rem;
     }}
 
     /* Keep content readable on smaller screens */
@@ -443,17 +565,17 @@ def hero():
 
 def plot_layout(fig, height=380):
     fig.update_layout(
-        template="plotly_white",
+        template="plotly_dark",
         height=height,
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
         font=dict(
             family="Arial, sans-serif",
-            color=TEXT,
+            color="#F4F7FC",
             size=12
         ),
         title_font=dict(
-            color=NAVY,
+            color="#FFFFFF",
             size=17
         ),
         margin=dict(l=20, r=20, t=55, b=30),
@@ -468,13 +590,13 @@ def plot_layout(fig, height=380):
 
     fig.update_xaxes(
         showgrid=True,
-        gridcolor="#EDF1F5",
+        gridcolor="#304765",
         zeroline=False
     )
 
     fig.update_yaxes(
         showgrid=True,
-        gridcolor="#EDF1F5",
+        gridcolor="#304765",
         zeroline=False
     )
 
@@ -601,18 +723,31 @@ with st.sidebar:
 
     st.divider()
 
-    section = st.radio(
+    main_menu = st.radio(
         "MAIN MENU",
         [
             "Dashboard",
-            "Explore opportunities",
-            "Opportunity details",
-            "Visual analytics",
-            "Data management",
-            "Email and settings"
+            "Opportunities",
+            "Insights & settings"
         ],
         label_visibility="visible"
     )
+
+    # Keep the main menu short, while retaining access to every feature.
+    if main_menu == "Dashboard":
+        section = "Dashboard"
+    elif main_menu == "Opportunities":
+        section = st.radio(
+            "OPPORTUNITY TOOLS",
+            ["Explore opportunities", "Opportunity details"],
+            label_visibility="visible"
+        )
+    else:
+        section = st.radio(
+            "MORE TOOLS",
+            ["Visual analytics", "Data management", "Email and settings"],
+            label_visibility="visible"
+        )
 
     st.divider()
 
@@ -710,7 +845,7 @@ if section == "Dashboard":
                 upcoming.sort_values(
                     "deadline_parsed"
                 )[columns].head(10),
-                use_container_width=True,
+                width="stretch",
                 hide_index=True
             )
 
@@ -754,8 +889,55 @@ if section == "Dashboard":
 
             st.plotly_chart(
                 fig,
-                use_container_width=True
+                width="stretch"
             )
+
+    st.markdown("---")
+
+    # Email is the notification channel; the dashboard remains the place
+    # where users browse and explore the full collection.
+    email_left, email_right = st.columns([1.35, 1])
+
+    with email_left:
+        st.markdown(
+            """
+            <div class="info-panel">
+                <div class="eyebrow">STAY INFORMED</div>
+                <h3>Opportunity updates by email</h3>
+                <p>
+                    The dashboard is available whenever you want to explore.
+                    Email reports provide a convenient summary of relevant
+                    opportunities and approaching deadlines, so you do not
+                    have to check the dashboard every day.
+                </p>
+                <span class="status-pill">Scheduled reports</span>
+                <p><strong>Tuesday and Friday · 6:00 AM (Kigali time)</strong></p>
+                <p>Each report highlights the five closest deadlines and
+                includes the filtered opportunities CSV.</p>
+            </div>
+            """,
+            unsafe_allow_html=True
+        )
+
+    with email_right:
+        st.markdown(
+            """
+            <div class="info-panel">
+                <div class="eyebrow">TWO WAYS TO DISCOVER</div>
+                <h3>Dashboard + email</h3>
+                <p><strong>Explore on the dashboard</strong><br>
+                Search, filter, compare, and open original opportunity pages.</p>
+                <p><strong>Stay updated by email</strong><br>
+                Receive concise reports with important deadlines and a data
+                attachment.</p>
+                <p class="muted-note">
+                    Email delivery is handled by the project's scheduled
+                    pipeline, independently of this dashboard.
+                </p>
+            </div>
+            """,
+            unsafe_allow_html=True
+        )
 
     st.markdown("---")
 
@@ -861,7 +1043,7 @@ elif section == "Explore opportunities":
 
     st.dataframe(
         results[display_columns],
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
@@ -1040,7 +1222,7 @@ elif section == "Visual analytics":
 
             st.plotly_chart(
                 fig,
-                use_container_width=True
+                width="stretch"
             )
 
     with c2:
@@ -1078,7 +1260,7 @@ elif section == "Visual analytics":
 
             st.plotly_chart(
                 fig,
-                use_container_width=True
+                width="stretch"
             )
 
     c3, c4 = st.columns(2)
@@ -1110,7 +1292,7 @@ elif section == "Visual analytics":
 
             st.plotly_chart(
                 fig,
-                use_container_width=True
+                width="stretch"
             )
 
     with c4:
@@ -1154,7 +1336,7 @@ elif section == "Visual analytics":
 
                 st.plotly_chart(
                     fig,
-                    use_container_width=True
+                    width="stretch"
                 )
 
             else:
@@ -1200,7 +1382,7 @@ elif section == "Visual analytics":
 
             st.plotly_chart(
                 fig,
-                use_container_width=True
+                width="stretch"
             )
 
         else:
@@ -1258,7 +1440,7 @@ elif section == "Data management":
 
                 st.dataframe(
                     df.head(20),
-                    use_container_width=True
+                    width="stretch"
                 )
 
             st.download_button(
@@ -1298,103 +1480,165 @@ elif section == "Email and settings":
 
     section_header(
         "Email and settings",
-        "Manage your reporting configuration and email delivery."
+        "Email keeps users informed between visits to the dashboard."
     )
 
-    sender = os.getenv(
-        "EMAIL_ADDRESS", ""
-    ).strip()
-
-    password = os.getenv(
-        "EMAIL_PASSWORD", ""
-    ).strip()
-
+    sender = os.getenv("EMAIL_ADDRESS", "").strip()
+    password = os.getenv("EMAIL_PASSWORD", "").strip()
     recipients = [
         x.strip()
         for x in os.getenv("RECIPIENTS", "").split(",")
         if x.strip()
     ]
 
-    c1, c2, c3 = st.columns(3)
+    configured = bool(sender and password and recipients)
 
-    c1.metric(
-        "Sender configured",
-        "Yes" if sender else "No"
+    st.markdown(
+        """
+        <div class="hero">
+            <div class="eyebrow">REPORTING AND NOTIFICATIONS</div>
+            <h1>Stay informed, wherever you are</h1>
+            <p>
+                Use the dashboard to explore opportunities in detail.
+                Email reports bring the most important updates directly
+                to configured inboxes.
+            </p>
+        </div>
+        """,
+        unsafe_allow_html=True
     )
 
-    c2.metric(
-        "App password configured",
-        "Yes" if password else "No"
-    )
+    st.subheader("How email works with the dashboard")
 
-    c3.metric(
-        "Recipients",
-        len(recipients)
-    )
+    info_a, info_b = st.columns(2)
+
+    with info_a:
+        st.markdown(
+            """
+            <div class="info-panel">
+                <h3>Dashboard — explore at any time</h3>
+                <p>Search and filter the full processed dataset, view
+                opportunity details, inspect visual summaries, and download
+                filtered results.</p>
+            </div>
+            """,
+            unsafe_allow_html=True
+        )
+
+    with info_b:
+        st.markdown(
+            """
+            <div class="info-panel">
+                <h3>Email — receive useful reminders</h3>
+                <p>Scheduled reports summarise the five closest deadlines
+                and attach the latest filtered opportunities CSV. This is
+                useful for users who may not open the dashboard regularly.</p>
+            </div>
+            """,
+            unsafe_allow_html=True
+        )
 
     st.markdown("---")
+    st.subheader("Reporting schedule")
 
+    schedule_left, schedule_right = st.columns([1, 1.4])
+
+    with schedule_left:
+        st.markdown(
+            """
+            <div class="info-panel">
+                <span class="status-pill">Configured project schedule</span>
+                <h3>Tuesday and Friday</h3>
+                <p><strong>06:00 AM · Africa/Kigali</strong></p>
+                <p class="muted-note">
+                    The schedule is managed by the project's cron job.
+                    This page displays the intended schedule; it does not
+                    start or manage the cron service.
+                </p>
+            </div>
+            """,
+            unsafe_allow_html=True
+        )
+
+    with schedule_right:
+        st.markdown(
+            """
+            <div class="info-panel">
+                <h3>What each report contains</h3>
+                <p>1. A short list of the five closest upcoming deadlines.</p>
+                <p>2. The latest filtered opportunities as a CSV attachment.</p>
+                <p>3. Links and key information to help recipients continue
+                to the original opportunity pages.</p>
+                <p class="muted-note">
+                    Always confirm eligibility and deadlines with the
+                    opportunity provider.
+                </p>
+            </div>
+            """,
+            unsafe_allow_html=True
+        )
+
+    st.markdown("---")
     st.subheader("Email configuration")
+
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Sender configured", "Yes" if sender else "No")
+    c2.metric("App password configured", "Yes" if password else "No")
+    c3.metric("Recipients configured", len(recipients))
+
+    if configured:
+        st.success("Email settings appear complete.")
+    else:
+        st.warning(
+            "Email settings are incomplete. Check EMAIL_ADDRESS, "
+            "EMAIL_PASSWORD and RECIPIENTS in your project's .env file."
+        )
 
     if sender:
         st.write(f"**Sender:** {sender}")
 
     if recipients:
-        st.write("**Recipients:** " + ", ".join(recipients))
+        st.write("**Configured recipients:** " + ", ".join(recipients))
 
     st.caption(
-        "Your Gmail App Password is never displayed. "
-        "Change email settings in your project's .env file."
+        "The Gmail App Password is never displayed. Keep credentials in "
+        "the .env file and do not commit that file to GitHub."
     )
 
     st.markdown("---")
+    st.subheader("Send a report now")
 
-    st.subheader("📨 Send opportunity report")
+    st.write(
+        "Use this option to send the current report immediately. "
+        "It does not change the regular Tuesday and Friday schedule."
+    )
 
     if not OPEN_CSV.exists():
-
         st.warning(
-            "The open opportunity CSV is missing. "
-            "Run python main.py first."
+            "The open opportunity CSV is missing. Run `python main.py` "
+            "from the project root to generate it."
         )
 
-    elif not sender or not password or not recipients:
-
-        st.warning(
-            "Complete EMAIL_ADDRESS, EMAIL_PASSWORD and RECIPIENTS "
-            "in your .env file."
+    elif not configured:
+        st.info(
+            "Complete the email settings in `.env` before sending a report."
         )
 
     else:
-
-        st.success("Your email configuration appears complete.")
-
-        if st.button(
-            "Send email report",
-            type="primary"
-        ):
-
+        if st.button("Send email report now", type="primary"):
             try:
-
                 from src.email_report import send_report
 
-                with st.spinner("Sending email report..."):
-
+                with st.spinner("Preparing and sending the email report..."):
                     send_report()
 
-                st.success(
-                    "Email report sent successfully."
-                )
+                st.success("Email report sent successfully.")
 
             except Exception as error:
-
-                st.error(
-                    f"Email delivery failed: {error}"
-                )
+                st.error(f"Email delivery failed: {error}")
 
     st.markdown("---")
-
-    st.subheader("Data file locations")
+    st.subheader("Data files used by the dashboard and email report")
 
     st.code(
         """
@@ -1406,8 +1650,8 @@ outputs/open_relevant_opportunities.parquet
     )
 
     st.info(
-        "To refresh the dashboard data, run python main.py "
-        "and then refresh the Streamlit page."
+        "To refresh the underlying data, run `python main.py`. "
+        "Then refresh the Streamlit page to load the updated CSV files."
     )
 
 
